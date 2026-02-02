@@ -1,0 +1,6 @@
+rootProject.name = 'clean-architecture-spring'
+
+include 'domain'
+include 'application'
+include 'infrastructure'
+include 'bootstrap'
